@@ -1,4 +1,5 @@
-<img width="2172" height="724" alt="ChatGPT Image Sep 27, 2026, 09_50_46 PM" src="https://github.com/user-attachments/assets/7850f1db-0ca3-4f9e-8a4b-6b7dbdc3368f" />
+<img width="2056" height="765" alt="From First Principles to Impact" src="https://github.com/user-attachments/assets/2a70749a-069f-46ec-b502-aa4f81495c4e" />
+
 
 <!-- ======================= INTRO ======================= -->
 
