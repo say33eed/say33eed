@@ -1,5 +1,4 @@
-<img width="2056" height="765" alt="From First Principles to Impact" src="https://github.com/user-attachments/assets/2a70749a-069f-46ec-b502-aa4f81495c4e" />
-
+<img width="2056" height="765" alt="From First Principles to Real Impact (2)" src="https://github.com/user-attachments/assets/c86d7bb7-057f-4665-b3ad-66de97f95387" />
 
 <!-- ======================= INTRO ======================= -->
 
