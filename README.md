@@ -22,7 +22,7 @@ foundations in modern web development.
 
 I enjoy understanding how things work from first principles and turning
 ideas into useful software. My current focus is **React, Next.js,
-TypeScript, and modern full-stack development**.
+TypeScript, Node.js, Express.js, and full-stack application development**.
 
 My long-term goal is to become a strong software engineer capable of
 building scalable products.
@@ -35,7 +35,7 @@ building scalable products.
 - ⚛️ Building projects with **React + TypeScript**
 - 🌐 Learning **Next.js App Router, Server Components & full-stack concepts**
 - 🧠 Strengthening **JavaScript, TypeScript, DSA & problem-solving**
-- 🛠️ Building and deploying real-world web projects
+- 🛠️ Building and deploying full-stack applications with **Node.js, Express.js & MongoDB**
 - 📚 Learning through **first-principles thinking and hands-on projects**
 - 🎯 Working toward becoming a **professional Full-Stack Web Engineer**
 
@@ -44,79 +44,55 @@ building scalable products.
 ## 🛠️ Skills & Technologies
 
 <p align="center">
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-  <img src="https://skillicons.dev/icons?i=html" />
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-  <img src="https://skillicons.dev/icons?i=css" />
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-  <img src="https://skillicons.dev/icons?i=js" />
-</a>
-<a href="https://www.typescriptlang.org/">
-  <img src="https://skillicons.dev/icons?i=ts" />
-</a>
-<a href="https://react.dev/">
-  <img src="https://skillicons.dev/icons?i=react" />
-</a>
-<a href="https://nextjs.org/">
-  <img src="https://skillicons.dev/icons?i=nextjs" />
-</a>
-<a href="https://tailwindcss.com/">
-  <img src="https://skillicons.dev/icons?i=tailwind" />
-</a>
-<a href="https://git-scm.com/">
-  <img src="https://skillicons.dev/icons?i=git" />
-</a>
-<a href="https://github.com/">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
-<a href="https://code.visualstudio.com/">
-  <img src="https://skillicons.dev/icons?i=vscode" />
-</a>
-
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></a>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" alt="React" /></a>
+  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" /></a>
+  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" /></a>
+  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" /></a>
+  <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" alt="Express.js" /></a>
+  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" /></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
+  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" /></a>
+  <a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" /></a>
 </p>
 
-## 📌 Featured Project
+Also working with **REST APIs, Better Auth, Google OAuth, Stripe, and Render**.
 
-### 🏋️ Fit Log
+---
 
-A fitness-focused web application built while learning modern React and Next.js development.
-<p>
-<a href="https://github.com/say33eed/fit-log">Repository</a>
-</p>
-<p>
-<a href="https://fit-log-tracker.vercel.app/">Live link</a>
-</p>
+## 📌 Featured Projects
 
-**Tech Stack:**
+### ✂️ AAYNA — Salon & Grooming Booking Platform
 
-![Next.js](https://img.shields.io/badge/Next.js-20232A?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=flat&logo=typescript&logoColor=3178C6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-20232A?style=flat&logo=tailwindcss&logoColor=06B6D4)
+A full-stack booking platform where customers can explore salon services,
+check availability, book appointments, and manage reservations.
 
-### 🧱 Dev Stack Builder
+**Key Features**
+- Service discovery, appointment scheduling, and availability checks to avoid booking conflicts
+- Email/password and Google sign-in with protected customer and admin access
+- Stripe Checkout, payment tracking, and a responsive interface
 
-A responsive web application for exploring development technologies and building a personalized tech stack.
+**Links:** [Live App](https://aayna-client.vercel.app/) · [Frontend](https://github.com/say33eed/aayna-client) · [Backend](https://github.com/say33eed/aayna-server)
 
-<p>
-  <a href="https://github.com/say33eed/dev-stack-picker">Repository</a>
-</p>
-<p>
-<a href="https://dev-stack-picker.netlify.app">Live link</a>
-</p>
+**Tech Stack:** Next.js · React · TypeScript · Tailwind CSS · Node.js · Express.js · MongoDB Atlas · Better Auth · Stripe · Vercel · Render
 
-**Tech Stack:**
+### 🎬 Frame — Creative Studio Marketplace
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=flat&logo=typescript&logoColor=3178C6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-20232A?style=flat&logo=tailwindcss&logoColor=06B6D4)
-![Vite](https://img.shields.io/badge/Vite-20232A?style=flat&logo=vite&logoColor=646CFF)
-![React Toastify](https://img.shields.io/badge/React_Toastify-20232A?style=flat&logo=react&logoColor=61DAFB)
-![JSON](https://img.shields.io/badge/JSON-20232A?style=flat&logo=json&logoColor=white)
+A full-stack marketplace for discovering and booking creative studios,
+with tools for studio owners to manage their listings.
 
+**Key Features**
+- Studio discovery, category filters, and detailed listings
+- Owner-managed studio listings with authentication and access control
+- Booking workflows with availability checks, conflict prevention, and invoices
+
+**Links:** [Live App](https://frame-client.vercel.app/) · [Frontend](https://github.com/say33eed/frame-client) · [Backend](https://github.com/say33eed/frame-server)
+
+**Tech Stack:** Next.js · React · TypeScript · Tailwind CSS · Node.js · Express.js · MongoDB Atlas · Better Auth · Vercel · Render
 
 ---
 
@@ -125,21 +101,18 @@ A responsive web application for exploring development technologies and building
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=say33eed&theme=tokyonight&hide_border=true"
+    alt="GitHub streak stats for say33eed"
   />
 </p>
-
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/md-sayed-mia-7a40ab228/">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
-</a>
-
+  <a href="https://www.linkedin.com/in/md-sayed-mia-7a40ab228/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
-
