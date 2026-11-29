@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an aspiring **Full-Stack Web Engineer** focused on building strong
+I'm an aspiring **Full-Stack Web Developer** focused on building strong
 foundations in modern web development.
 
 I enjoy understanding how things work from first principles and turning
@@ -31,14 +31,13 @@ building scalable products.
 
 ## 🚀 What I'm Doing Now
 
-- 🔭 Exploring **Next.js** and modern full-stack development
-- ⚛️ Building projects with **React + TypeScript**
-- 🌐 Learning **Next.js App Router, Server Components & full-stack concepts**
-- 🧠 Strengthening **JavaScript, TypeScript, DSA & problem-solving**
-- 🛠️ Building and deploying full-stack applications with **Node.js, Express.js & MongoDB**
-- 📚 Learning through **first-principles thinking and hands-on projects**
-- 🎯 Working toward becoming a **professional Full-Stack Web Engineer**
-
+- 💻 Building full-stack applications with **Next.js, React, TypeScript, Node.js, Express.js, and MongoDB**
+- 🧠 Strengthening my **JavaScript, TypeScript, Data Structures & Algorithms, and problem-solving skills**
+- 🛠️ Exploring **software architecture, API design, and scalable application development**
+- 🚀 Developing, testing, and deploying real-world projects
+- 📚 Learning through **first-principles thinking and hands-on experience**
+- 🎯 Working toward becoming a **skilled software engineer** capable of building impactful products
+  
 ---
 
 ## 🛠️ Skills & Technologies
